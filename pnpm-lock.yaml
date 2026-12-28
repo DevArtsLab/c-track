@@ -168,7 +168,7 @@ importers:
     dependencies:
       '@cloudflare/workers-response-store':
         specifier: ^1.1.0
-        version: 1.1.0
+        version: 1.2.1
       '@vinext/cloudflare':
         specifier: ^1.1.0
         version: 1.1.0(@cloudflare/vite-plugin@2.2.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))(workerd@1.20261208.1))(cf@1.1.0(@types/node@26.6.12))(vinext@1.1.0(@types/node@26.6.12)(@vitejs/plugin-react@6.1.2(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))
@@ -319,6 +319,10 @@ packages:
 
   '@cloudflare/workers-response-store@1.1.0':
     resolution: {integrity: sha512-qQnh6eP7+cQmLntL8xii48lw6tdvJsr2Lnsk7ZLUyFdIGA6llrM0IskVxqzPshDJXS40iRHWBcgxNXmrOwSyeQ==}
+    engines: {node: '>=22'}
+
+  '@cloudflare/workers-response-store@1.2.1':
+    resolution: {integrity: sha512-fJ1oqoMXb0N+WygOd1+lzIEJFHkXqnzmNW+VRVuXYePJLdUuc0NOpgR1YwuVIjF1L6mibWBbOKT8Kytbn/QWqg==}
     engines: {node: '>=22'}
 
   '@cloudflare/workers-types@5.20261208.1':
@@ -1836,6 +1840,8 @@ snapshots:
     optional: true
 
   '@cloudflare/workers-response-store@1.1.0': {}
+
+  '@cloudflare/workers-response-store@1.2.1': {}
 
   '@cloudflare/workers-types@5.20261208.1': {}
 
