@@ -190,7 +190,7 @@ importers:
         version: 1.2.1
       '@vinext/cloudflare':
         specifier: ^1.1.0
-        version: 1.1.0(@cloudflare/vite-plugin@2.2.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))(workerd@1.20261208.1))(cf@1.1.0(@types/node@26.6.12))(vinext@1.1.0(@types/node@26.6.12)(@vitejs/plugin-react@6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))
+        version: 1.5.1(@cloudflare/vite-plugin@2.2.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))(workerd@1.20261208.1))(cf@1.1.0(@types/node@26.6.12))(vinext@1.4.9(@types/node@26.6.12)(@vitejs/plugin-react@6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))
       react:
         specifier: latest
         version: 19.3.1
@@ -202,7 +202,7 @@ importers:
         version: 19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12)))
       vinext:
         specifier: ^1.1.0
-        version: 1.1.0(@types/node@26.6.12)(@vitejs/plugin-react@6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))
+        version: 1.4.9(@types/node@26.6.12)(@vitejs/plugin-react@6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))
     devDependencies:
       '@cloudflare/vite-plugin':
         specifier: 2.2.3
@@ -220,7 +220,7 @@ importers:
         specifier: latest
         version: 19.3.0(@types/react@19.3.4)
       '@vitejs/plugin-react':
-        specifier: ^6.1.2
+        specifier: ^6.4.0
         version: 6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))
       '@vitejs/plugin-rsc':
         specifier: ^0.5.37
@@ -335,10 +335,6 @@ packages:
     engines: {node: '>=16'}
     cpu: [x64]
     os: [win32]
-
-  '@cloudflare/workers-response-store@1.1.0':
-    resolution: {integrity: sha512-qQnh6eP7+cQmLntL8xii48lw6tdvJsr2Lnsk7ZLUyFdIGA6llrM0IskVxqzPshDJXS40iRHWBcgxNXmrOwSyeQ==}
-    engines: {node: '>=22'}
 
   '@cloudflare/workers-response-store@1.2.1':
     resolution: {integrity: sha512-fJ1oqoMXb0N+WygOd1+lzIEJFHkXqnzmNW+VRVuXYePJLdUuc0NOpgR1YwuVIjF1L6mibWBbOKT8Kytbn/QWqg==}
@@ -958,22 +954,22 @@ packages:
     resolution: {integrity: sha512-/iYJ34PDu4lty1TXdL86qHEw8viveHTllG1PWLuJX8tSFfqKL7kyVJeUORJmQ250bHB0h+alcalXUlza3c/NSA==}
     engines: {node: '>=22'}
 
-  '@vinext/cloudflare@1.1.0':
-    resolution: {integrity: sha512-AQVYlrGuu85HckaENIi87yN84eOFvXI29aBA0yp16Sq7iol2BKlNJTv09RSix0R8CxyUgQmJ5f3aHZifahGYHQ==}
+  '@vinext/cloudflare@1.5.1':
+    resolution: {integrity: sha512-g7Uh9sRlCyF70YaA25R9WDiCz2xDbfIaH2lEmKS+Qx0N8Ht+1iWAVVKumBXLBtZ/jIBq18YD6zRZ33t4+zTkeQ==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
       '@cloudflare/vite-plugin': '*'
       cf: '*'
-      vinext: ^1.1.0
+      vinext: ^1.4.8
     peerDependenciesMeta:
       '@cloudflare/vite-plugin':
         optional: true
       cf:
         optional: true
 
-  '@vinext/types@1.0.1':
-    resolution: {integrity: sha512-zH4WbVl47rNGxG8Y7XoWJAc8e0VQFQ+r8Cuh0crv1L2SuNovDD3jMtxQDjzoS1b9hYaZXbds0CjRo5tSm7F9Zw==}
+  '@vinext/types@1.0.2':
+    resolution: {integrity: sha512-ORcuy4DNiT2EFsLsCh2FtZz1I7Q3HGf1PSu80ALqwlq+en7UJeLKQE7FmKgvW0cJL79GvZuZe4jddzGpqDMw/Q==}
     engines: {node: '>=22'}
 
   '@vitejs/plugin-react@6.4.0':
@@ -1633,17 +1629,17 @@ packages:
     peerDependencies:
       browserslist: '>= 4.21.0'
 
-  vinext@1.1.0:
-    resolution: {integrity: sha512-ZvmmkprGpni9N4ml4hmV0Z24PIJerTWWTbr8A15R36kvsJvDvgp0pL0UUY6432+9CJ9cftEAcd/7zecbQ0RiGg==}
+  vinext@1.4.9:
+    resolution: {integrity: sha512-/dInJs+oOT9JSmIJX5lyn93VTMBPXLcRJa/wEJ+boq+Tz8/mcw9rgFprsjuxsk2Ff8jPpAFW+GghUVcOOEzqbA==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
       '@mdx-js/rollup': ^3.0.0
       '@vitejs/plugin-react': ^5.1.4 || ^6.0.0
-      '@vitejs/plugin-rsc': ^0.5.34
-      react: ^19.2.6
-      react-dom: ^19.2.6
-      react-server-dom-webpack: ^19.2.6
+      '@vitejs/plugin-rsc': ^0.5.37
+      react: ^19.3.1
+      react-dom: ^19.3.1
+      react-server-dom-webpack: ^19.3.1
       vite: ^8.0.0
     peerDependenciesMeta:
       '@mdx-js/rollup':
@@ -1857,8 +1853,6 @@ snapshots:
 
   '@cloudflare/workerd-windows-64@1.20261217.1':
     optional: true
-
-  '@cloudflare/workers-response-store@1.1.0': {}
 
   '@cloudflare/workers-response-store@1.2.1': {}
 
@@ -2300,15 +2294,15 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@vinext/cloudflare@1.1.0(@cloudflare/vite-plugin@2.2.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))(workerd@1.20261208.1))(cf@1.1.0(@types/node@26.6.12))(vinext@1.1.0(@types/node@26.6.12)(@vitejs/plugin-react@6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))':
+  '@vinext/cloudflare@1.5.1(@cloudflare/vite-plugin@2.2.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))(workerd@1.20261208.1))(cf@1.1.0(@types/node@26.6.12))(vinext@1.4.9(@types/node@26.6.12)(@vitejs/plugin-react@6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))':
     dependencies:
-      '@cloudflare/workers-response-store': 1.1.0
-      vinext: 1.1.0(@types/node@26.6.12)(@vitejs/plugin-react@6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))
+      '@cloudflare/workers-response-store': 1.2.1
+      vinext: 1.4.9(@types/node@26.6.12)(@vitejs/plugin-react@6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))
     optionalDependencies:
       '@cloudflare/vite-plugin': 2.2.3(@types/node@26.6.12)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))(workerd@1.20261208.1)
       cf: 1.1.0(@types/node@26.6.12)
 
-  '@vinext/types@1.0.1': {}
+  '@vinext/types@1.0.2': {}
 
   '@vitejs/plugin-react@6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))':
     dependencies:
@@ -2937,11 +2931,11 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
-  vinext@1.1.0(@types/node@26.6.12)(@vitejs/plugin-react@6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)):
+  vinext@1.4.9(@types/node@26.6.12)(@vitejs/plugin-react@6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(@vitejs/plugin-rsc@0.5.41(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)))(react-dom@19.3.1(react@19.3.1))(react-server-dom-webpack@19.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(webpack@5.111.1(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.5(@types/node@26.6.12))))(react@19.3.1)(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2)):
     dependencies:
       '@unpic/react': 1.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@vercel/og': 1.0.3(@types/node@26.6.12)
-      '@vinext/types': 1.0.1
+      '@vinext/types': 1.0.2
       '@vitejs/plugin-react': 6.4.0(vite@8.3.7(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.2))
       ipaddr.js: 2.5.0
       magic-string: 0.30.21
